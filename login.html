@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Buzzora – Login</title>
+<style>
+    body {
+        margin: 0;
+        padding: 0;
+        background: url("https://www.shutterstock.com/image-vector/retro-70s-60s-groovy-hippie-600nw-2304847181.jpg") no-repeat center center fixed;
+        background-size: cover;
+
+        font-family: Arial, sans-serif;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        height: 100vh;
+    }
+
+    .login-container {
+        background: rgba(255, 248, 213, 0.92); 
+        border: 2px solid gold;
+        padding: 40px;
+        width: 350px;
+        border-radius: 15px;
+        box-shadow: 0 0 20px rgba(0,0,0,0.2);
+        text-align: center;
+    }
+
+    .login-title {
+        font-size: 32px;
+        font-weight: bold;
+        color: #5a4b00;
+        margin-bottom: 25px;
+    }
+
+    .input-box {
+        width: 100%;
+        padding: 12px;
+        margin: 10px 0;
+        border: 1px solid gold;
+        border-radius: 10px;
+        background: #fff;
+        font-size: 15px;
+    }
+
+    .login-btn {
+        width: 100%;
+        padding: 12px;
+        background: gold;
+        color: #5a4b00;
+        font-weight: bold;
+        border: none;
+        border-radius: 10px;
+        cursor: pointer;
+        margin-top: 10px;
+        font-size: 16px;
+    }
+
+    .login-btn:hover {
+        opacity: 0.9;
+    }
+
+    .forgot {
+        margin-top: 10px;
+        font-size: 14px;
+    }
+
+    .forgot a {
+        color: #b8860b;
+        text-decoration: none;
+        font-weight: bold;
+    }
+
+    .signup-box {
+        margin-top: 20px;
+        background: #fff3b0;
+        padding: 15px;
+        border-radius: 10px;
+        border: 1px solid gold;
+    }
+
+    .signup-box a {
+        color: #b8860b;
+        font-weight: bold;
+        text-decoration: none;
+    }
+</style>
+
+</head>
+<body>
+
+<div class="login-container">
+    <div class="login-title">Buzzora</div>
+
+    <input type="text" class="input-box" placeholder="Username or Email">
+    <input type="password" class="input-box" placeholder="Password">
+
+    <button class="login-btn">Log In</button>
+
+    <div class="forgot">
+        <a href="#">Forgot password?</a>
+    </div>
+
+    <div class="signup-box">
+        Don’t have an account?
+        <a href="#">Sign Up</a>
+    </div>
+</div>
+</body>
+</html>
+
